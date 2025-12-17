@@ -1,0 +1,660 @@
+{
+  "trilogies": [
+    {
+      "id": 1,
+      "title": "Toy Story",
+      "watched": false,
+      "my_rate": 0,
+      "her_rate": 0,
+      "image": "Toy_Story.jpg",
+      "description": "Os brinquedos ganham vida quando os donos não estão olhando. Uma saga emocionante sobre amizade, crescimento e lealdade.",
+      "movies": [
+        {
+          "name": "Toy Story (1995)",
+          "watched": false
+        },
+        {
+          "name": "Toy Story 2 (1999)",
+          "watched": false
+        },
+        {
+          "name": "Toy Story 3 (2010)",
+          "watched": false
+        },
+        {
+          "name": "Toy Story 4 (2019)",
+          "watched": false
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Antes do... (Before Trilogy)",
+      "watched": false,
+      "my_rate": 0,
+      "her_rate": 0,
+      "image": "antes_dos.jpg",
+      "description": "A história de amor realista entre Jesse e Celine, revisitada a cada 9 anos. Diálogos profundos sobre a vida, o tempo e o amor.",
+      "movies": [
+        {
+          "name": "Antes do Amanhecer (1995)",
+          "watched": false
+        },
+        {
+          "name": "Antes do Pôr do Sol (2004)",
+          "watched": false
+        },
+        {
+          "name": "Antes da Meia-Noite (2013)",
+          "watched": false
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "De Volta para O Futuro",
+      "watched": false,
+      "my_rate": 0,
+      "her_rate": 0,
+      "image": "de_volta_para_o_futuro.jpg",
+      "description": "Marty McFly viaja no tempo em um DeLorean. Uma aventura clássica sobre mudar o passado e salvar o futuro.",
+      "movies": [
+        {
+          "name": "De Volta para o Futuro (1985)",
+          "watched": false
+        },
+        {
+          "name": "De Volta para o Futuro II (1989)",
+          "watched": false
+        },
+        {
+          "name": "De Volta para o Futuro III (1990)",
+          "watched": false
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Jurassic Park",
+      "watched": false,
+      "my_rate": 0,
+      "her_rate": 0,
+      "image": "Jurassic_Park.jpg",
+      "description": "A clonagem de dinossauros sai do controle. A luta pela sobrevivência contra as criaturas mais perigosas da história.",
+      "movies": [
+        {
+          "name": "Jurassic Park (1993)",
+          "watched": false
+        },
+        {
+          "name": "O Mundo Perdido (1997)",
+          "watched": false
+        },
+        {
+          "name": "Jurassic Park III (2001)",
+          "watched": false
+        },
+        {
+          "name": "Jurassic World (2015)",
+          "watched": false
+        },
+        {
+          "name": "Reino Ameaçado (2018)",
+          "watched": false
+        },
+        {
+          "name": "Domínio (2022)",
+          "watched": false
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Alien",
+      "watched": false,
+      "my_rate": 0,
+      "her_rate": 0,
+      "image": "alien.jpg",
+      "description": "O terror no espaço onde a Tenente Ripley enfrenta a criatura mais letal do universo, o Xenomorfo.",
+      "movies": [
+        {
+          "name": "Alien, o 8º Passageiro (1979)",
+          "watched": false
+        },
+        {
+          "name": "Aliens, O Resgate (1986)",
+          "watched": false
+        },
+        {
+          "name": "Alien 3 (1992)",
+          "watched": false
+        },
+        {
+          "name": "Alien: A Ressurreição (1997)",
+          "watched": false
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Harry Potter",
+      "watched": false,
+      "my_rate": 0,
+      "her_rate": 0,
+      "image": "Harry_Potter.jpg",
+      "description": "A jornada do menino que sobreviveu, descobrindo o mundo mágico de Hogwarts e enfrentando o Lorde das Trevas.",
+      "movies": [
+        {
+          "name": "Pedra Filosofal",
+          "watched": false
+        },
+        {
+          "name": "Câmara Secreta",
+          "watched": false
+        },
+        {
+          "name": "Prisioneiro de Azkaban",
+          "watched": false
+        },
+        {
+          "name": "Cálice de Fogo",
+          "watched": false
+        },
+        {
+          "name": "Ordem da Fênix",
+          "watched": false
+        },
+        {
+          "name": "Enigma do Príncipe",
+          "watched": false
+        },
+        {
+          "name": "Relíquias da Morte Pt 1",
+          "watched": false
+        },
+        {
+          "name": "Relíquias da Morte Pt 2",
+          "watched": false
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Jogos Vorazes",
+      "watched": false,
+      "my_rate": 0,
+      "her_rate": 0,
+      "image": "Jogos_Vorazes.jpg",
+      "description": "Katniss Everdeen inicia uma revolução em um futuro distópico ao participar de um reality show mortal.",
+      "movies": [
+        {
+          "name": "Jogos Vorazes (2012)",
+          "watched": false
+        },
+        {
+          "name": "Em Chamas (2013)",
+          "watched": false
+        },
+        {
+          "name": "A Esperança - Parte 1 (2014)",
+          "watched": false
+        },
+        {
+          "name": "A Esperança - O Final (2015)",
+          "watched": false
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Divergente",
+      "watched": false,
+      "my_rate": 0,
+      "her_rate": 0,
+      "image": "Divergente.jpg",
+      "description": "Em uma sociedade dividida por facções, Tris descobre que não se encaixa em nenhuma e se torna uma ameaça.",
+      "movies": [
+        {
+          "name": "Divergente (2014)",
+          "watched": false
+        },
+        {
+          "name": "Insurgente (2015)",
+          "watched": false
+        },
+        {
+          "name": "Convergente (2016)",
+          "watched": false
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Pânico",
+      "watched": false,
+      "my_rate": 0,
+      "her_rate": 0,
+      "image": "panico.jpg",
+      "description": "O clássico slasher onde Sidney Prescott é perseguida pelo mascarado Ghostface, que adora filmes de terror.",
+      "movies": [
+        {
+          "name": "Pânico (1996)",
+          "watched": false
+        },
+        {
+          "name": "Pânico 2 (1997)",
+          "watched": false
+        },
+        {
+          "name": "Pânico 3 (2000)",
+          "watched": false
+        },
+        {
+          "name": "Pânico 4 (2011)",
+          "watched": false
+        },
+        {
+          "name": "Pânico (2022)",
+          "watched": false
+        },
+        {
+          "name": "Pânico VI (2023)",
+          "watched": false
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Maze Runner",
+      "watched": false,
+      "my_rate": 0,
+      "her_rate": 0,
+      "image": "Maze_Runner.jpg",
+      "description": "Thomas acorda em um labirinto mortal sem memória e precisa liderar uma fuga impossível.",
+      "movies": [
+        {
+          "name": "Correr ou Morrer (2014)",
+          "watched": false
+        },
+        {
+          "name": "Prova de Fogo (2015)",
+          "watched": false
+        },
+        {
+          "name": "A Cura Mortal (2018)",
+          "watched": false
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Indiana Jones",
+      "watched": false,
+      "my_rate": 0,
+      "her_rate": 0,
+      "image": "Indiana_Jones.jpg",
+      "description": "As aventuras do arqueólogo mais famoso do cinema em busca de relíquias históricas perigosas.",
+      "movies": [
+        {
+          "name": "Caçadores da Arca Perdida",
+          "watched": false
+        },
+        {
+          "name": "O Templo da Perdição",
+          "watched": false
+        },
+        {
+          "name": "A Última Cruzada",
+          "watched": false
+        },
+        {
+          "name": "Reino da Caveira de Cristal",
+          "watched": false
+        },
+        {
+          "name": "Relíquia do Destino",
+          "watched": false
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "As Crônicas de Nárnia",
+      "watched": false,
+      "my_rate": 0,
+      "her_rate": 0,
+      "image": "as_cronicas_de_narnia.jpg",
+      "description": "Irmãos descobrem um mundo mágico dentro de um guarda-roupa e lutam contra a Feiticeira Branca.",
+      "movies": [
+        {
+          "name": "O Leão, a Feiticeira e o Guarda-Roupa",
+          "watched": false
+        },
+        {
+          "name": "Príncipe Caspian",
+          "watched": false
+        },
+        {
+          "name": "A Viagem do Peregrino da Alvorada",
+          "watched": false
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Piratas do Caribe",
+      "watched": false,
+      "my_rate": 0,
+      "her_rate": 0,
+      "image": "Pirata_dos_Caribes.jpg",
+      "description": "As aventuras do Capitão Jack Sparrow pelos sete mares, enfrentando maldições e monstros.",
+      "movies": [
+        {
+          "name": "A Maldição do Pérola Negra",
+          "watched": false
+        },
+        {
+          "name": "O Baú da Morte",
+          "watched": false
+        },
+        {
+          "name": "No Fim do Mundo",
+          "watched": false
+        },
+        {
+          "name": "Navegando em Águas Misteriosas",
+          "watched": false
+        },
+        {
+          "name": "A Vingança de Salazar",
+          "watched": false
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "American Pie",
+      "watched": false,
+      "my_rate": 0,
+      "her_rate": 0,
+      "image": "American_Pie.jpg",
+      "description": "Comédia sobre amigos tentando perder a virgindade e as confusões da vida adulta.",
+      "movies": [
+        {
+          "name": "American Pie (1999)",
+          "watched": false
+        },
+        {
+          "name": "American Pie 2 (2001)",
+          "watched": false
+        },
+        {
+          "name": "O Casamento (2003)",
+          "watched": false
+        },
+        {
+          "name": "O Reencontro (2012)",
+          "watched": false
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "Atividade Paranormal",
+      "watched": false,
+      "my_rate": 0,
+      "her_rate": 0,
+      "image": "Atividade_Paranormal.jpg",
+      "description": "Terror found-footage sobre uma presença demoníaca assombrando uma casa.",
+      "movies": [
+        {
+          "name": "Atividade Paranormal 1",
+          "watched": false
+        },
+        {
+          "name": "Atividade Paranormal 2",
+          "watched": false
+        },
+        {
+          "name": "Atividade Paranormal 3",
+          "watched": false
+        },
+        {
+          "name": "Atividade Paranormal 4",
+          "watched": false
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "title": "O Chamado",
+      "watched": false,
+      "my_rate": 0,
+      "her_rate": 0,
+      "image": "O_Chamado.jpg",
+      "description": "Uma fita de vídeo amaldiçoada mata quem assiste em sete dias. Samara está chegando.",
+      "movies": [
+        {
+          "name": "O Chamado (2002)",
+          "watched": false
+        },
+        {
+          "name": "O Chamado 2 (2005)",
+          "watched": false
+        },
+        {
+          "name": "O Chamado 3 (2017)",
+          "watched": false
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "title": "Shrek",
+      "watched": false,
+      "my_rate": 0,
+      "her_rate": 0,
+      "image": "Shrek.jpg",
+      "description": "Um ogro parte em uma jornada para resgatar uma princesa e salvar seu pântano.",
+      "movies": [
+        {
+          "name": "Shrek (2001)",
+          "watched": false
+        },
+        {
+          "name": "Shrek 2 (2004)",
+          "watched": false
+        },
+        {
+          "name": "Shrek Terceiro (2007)",
+          "watched": false
+        },
+        {
+          "name": "Shrek Para Sempre (2010)",
+          "watched": false
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "title": "Kung Fu Panda",
+      "watched": false,
+      "my_rate": 0,
+      "her_rate": 0,
+      "image": "Kung_Fu_Panda.jpg",
+      "description": "Po, um panda desajeitado, é escolhido como o Dragão Guerreiro.",
+      "movies": [
+        {
+          "name": "Kung Fu Panda (2008)",
+          "watched": false
+        },
+        {
+          "name": "Kung Fu Panda 2 (2011)",
+          "watched": false
+        },
+        {
+          "name": "Kung Fu Panda 3 (2016)",
+          "watched": false
+        },
+        {
+          "name": "Kung Fu Panda 4 (2024)",
+          "watched": false
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "title": "Como Treinar o Seu Dragão",
+      "watched": false,
+      "my_rate": 0,
+      "her_rate": 0,
+      "image": "Como_Treinar_o_Seu_Dragao.jpg",
+      "description": "A amizade improvável entre um viking e um dragão muda o mundo.",
+      "movies": [
+        {
+          "name": "Como Treinar o Seu Dragão 1",
+          "watched": false
+        },
+        {
+          "name": "Como Treinar o Seu Dragão 2",
+          "watched": false
+        },
+        {
+          "name": "Como Treinar o Seu Dragão 3",
+          "watched": false
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "title": "Madagascar",
+      "watched": false,
+      "my_rate": 0,
+      "her_rate": 0,
+      "image": "Madagascar.jpg",
+      "description": "Animais do zoológico de NY tentam sobreviver na selva.",
+      "movies": [
+        {
+          "name": "Madagascar (2005)",
+          "watched": false
+        },
+        {
+          "name": "Madagascar 2 (2008)",
+          "watched": false
+        },
+        {
+          "name": "Madagascar 3 (2012)",
+          "watched": false
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "title": "Carros",
+      "watched": false,
+      "my_rate": 0,
+      "her_rate": 0,
+      "image": "Carros.jpg",
+      "description": "Relâmpago McQueen aprende que a vida é sobre a viagem, não a chegada.",
+      "movies": [
+        {
+          "name": "Carros (2006)",
+          "watched": false
+        },
+        {
+          "name": "Carros 2 (2011)",
+          "watched": false
+        },
+        {
+          "name": "Carros 3 (2017)",
+          "watched": false
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "title": "Frozen",
+      "watched": false,
+      "my_rate": 0,
+      "her_rate": 0,
+      "image": "Frozen.jpg",
+      "description": "Anna e Elsa descobrem o poder do amor entre irmãs e magia de gelo.",
+      "movies": [
+        {
+          "name": "Frozen (2013)",
+          "watched": false
+        },
+        {
+          "name": "Frozen 2 (2019)",
+          "watched": false
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "title": "A Era do Gelo",
+      "watched": false,
+      "my_rate": 0,
+      "her_rate": 0,
+      "image": "A_Era_do_Gelo.jpg",
+      "description": "Um bando improvável tenta sobreviver à Era Glacial.",
+      "movies": [
+        {
+          "name": "A Era do Gelo (2002)",
+          "watched": false
+        },
+        {
+          "name": "O Degelo (2006)",
+          "watched": false
+        },
+        {
+          "name": "Despertar dos Dinossauros (2009)",
+          "watched": false
+        },
+        {
+          "name": "Deriva Continental (2012)",
+          "watched": false
+        },
+        {
+          "name": "O Big Bang (2016)",
+          "watched": false
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "title": "Princesas Clássicas",
+      "watched": false,
+      "my_rate": 0.4,
+      "her_rate": 0.6,
+      "image": "princesas.jpg",
+      "description": "As histórias de contos de fadas mais icônicas da Disney.",
+      "movies": [
+        {
+          "name": "Branca de Neve (1937)",
+          "watched": false
+        },
+        {
+          "name": "Cinderela (1950)",
+          "watched": false
+        },
+        {
+          "name": "A Bela Adormecida (1959)",
+          "watched": false
+        },
+        {
+          "name": "A Pequena Sereia (1989)",
+          "watched": false
+        },
+        {
+          "name": "A Bela e a Fera (1991)",
+          "watched": false
+        },
+        {
+          "name": "Aladdin (1992)",
+          "watched": false
+        }
+      ]
+    }
+  ]
+}
